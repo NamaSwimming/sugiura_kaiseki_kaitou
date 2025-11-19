@@ -960,7 +960,84 @@ $\lim_{n \to \infty} \sqrt[n]{a_0}  =1$であるから，補題により
 \end{tproof}
 
 
-\problemtodo{p42--43}{1}
+\problem{p42--43}{1}
+
+\begin{tproof}
+集合 $X$ として， $X=\mathbb{R}^n$ をとる．
+$X$ の二点 $a,b \in \mathbb{R}^n$ に対して
+\[
+  \overrightarrow{ab}=b-a
+\]
+と定める．
+
+このとき $a = (a_1,\dots,a_n)$, $b=(b_1,\dots,b_n)$ とかけば，
+\[
+  b-a = (b_1-a_1,\dots,b_n-a_n)
+\]
+となる．各成分 $b_i-a_i$ は$\mathbb{R}$ の元であるから，$b-a \in \mathbb{R}^n$ である．
+
+さらにこのときアフィン空間の条件1），2），3）が満たされることを確かめる：
+
+
+\noindent{\bf 1）}
+
+任意の $a,b \in \mathbb{R}^n$ に対し，上の規則で
+$\overrightarrow{ab}=b-a$ が定まるので，ベクトルは確かに存在する．
+またもし $\overrightarrow{ab}=u$ かつ $\overrightarrow{ab}=v$
+となるベクトル $u , v \in \mathbb{R}^n$の存在を仮定すると，
+定義から $u=b-a$ かつ $v=b-a$ なので $u=v$ である．
+したがって二点 $a,b$ には唯一つのベクトル $\overrightarrow{ab}$ が対応する．
+
+
+\noindent{\bf 2）}
+
+任意のベクトル $u \in \mathbb{R}^n$ と点 $a \in \mathbb{R}^n$ をとる．
+\[
+  b = a+u \in\mathbb{R}^n
+\]
+とおけば，
+\[
+  \overrightarrow{ab}=b-a=(a+u)-a=u
+\]
+となり，条件をみたす点 $b$ が少なくとも 1 つ存在する．
+
+一方，もし $b',b'' \in \mathbb{R}^n$ が
+\[
+  \overrightarrow{ab'}=u,\qquad \overrightarrow{ab''}=u
+\]
+をみたすとすると，定義より
+\[
+  b'-a=u,\qquad b''-a=u
+\]
+であるから，$b'=a+u=b''$ となる．
+したがってそのような点 $b$ は唯一つである．
+
+\noindent{\bf 3）}
+
+任意の三点 $a,b,c\in\mathbb{R}^n$ をとる．
+定義により
+\[
+  \overrightarrow{ab}=b-a,\quad
+  \overrightarrow{bc}=c-b,\quad
+  \overrightarrow{ac}=c-a
+\]
+である．したがって
+\[
+  \overrightarrow{ab}+\overrightarrow{bc}
+   =(b-a)+(c-b)
+   =c-a
+   =\overrightarrow{ac}
+\]
+が成り立つ．
+
+
+以上より，$X=\mathbb{R}^n$ と $V=\mathbb{R}^n$ に対し
+$\overrightarrow{ab}=b-a$ と定めるとき，
+アフィン空間の条件 1），2）,3） がすべて成立する．
+これが証明すべきことであった．
+\end{tproof}
+
+
 \problemtodo{p42--43}{2}
 
 \problem{p42--43}{3}

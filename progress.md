@@ -1,6 +1,6 @@
 # 進捗
 
-## <picture><source media="(prefers-color-scheme: dark)" alt="70%"  srcset="https://img.shields.io/badge/70%25-8c8e02"><source media="(prefers-color-scheme: light)" alt="70%"  srcset="https://img.shields.io/badge/70%25-e5e833"><img alt="70%" src="https://img.shields.io/badge/70%25-e5e833"></picture>&nbsp; 第1章：実数と連続（51 問 / 4 問 / 75 問）
+## <picture><source media="(prefers-color-scheme: dark)" alt="70%"  srcset="https://img.shields.io/badge/70%25-8c8e02"><source media="(prefers-color-scheme: light)" alt="70%"  srcset="https://img.shields.io/badge/70%25-e5e833"><img alt="70%" src="https://img.shields.io/badge/70%25-e5e833"></picture>&nbsp; 第1章：実数と連続（52 問 / 4 問 / 75 問）
 
 ### <picture><source media="(prefers-color-scheme: dark)" alt="100%"  srcset="https://img.shields.io/badge/100%25-1f9b03"><source media="(prefers-color-scheme: light)" alt="100%"  srcset="https://img.shields.io/badge/100%25-46c12a"><img alt="100%" src="https://img.shields.io/badge/100%25-46c12a"></picture>&nbsp; p2（1 問 / 0 問 / 1 問）
 
@@ -58,14 +58,14 @@
 - [x] <picture><source media="(prefers-color-scheme: dark)" alt="100%"  srcset="https://img.shields.io/badge/100%25-1f9b03"><source media="(prefers-color-scheme: light)" alt="100%"  srcset="https://img.shields.io/badge/100%25-46c12a"><img alt="100%" src="https://img.shields.io/badge/100%25-46c12a"></picture>&nbsp; **p31–33：11**
 </details>
 
-### <picture><source media="(prefers-color-scheme: dark)" alt="20%"  srcset="https://img.shields.io/badge/20%25-a80319"><source media="(prefers-color-scheme: light)" alt="20%"  srcset="https://img.shields.io/badge/20%25-db3047"><img alt="20%" src="https://img.shields.io/badge/20%25-db3047"></picture>&nbsp; p42–43（2 問 / 0 問 / 12 問）
+### <picture><source media="(prefers-color-scheme: dark)" alt="30%"  srcset="https://img.shields.io/badge/30%25-b55003"><source media="(prefers-color-scheme: light)" alt="30%"  srcset="https://img.shields.io/badge/30%25-e88133"><img alt="30%" src="https://img.shields.io/badge/30%25-e88133"></picture>&nbsp; p42–43（3 問 / 0 問 / 12 問）
 
 <details>
 <summary>内訳</summary>
 
 <br/>
 
-- [ ] <picture><source media="(prefers-color-scheme: dark)" alt="0%"  srcset="https://img.shields.io/badge/0%25-a80319"><source media="(prefers-color-scheme: light)" alt="0%"  srcset="https://img.shields.io/badge/0%25-db3047"><img alt="0%" src="https://img.shields.io/badge/0%25-db3047"></picture>&nbsp; **p42–43：1**
+- [x] <picture><source media="(prefers-color-scheme: dark)" alt="100%"  srcset="https://img.shields.io/badge/100%25-1f9b03"><source media="(prefers-color-scheme: light)" alt="100%"  srcset="https://img.shields.io/badge/100%25-46c12a"><img alt="100%" src="https://img.shields.io/badge/100%25-46c12a"></picture>&nbsp; **p42–43：1**
 - [ ] <picture><source media="(prefers-color-scheme: dark)" alt="0%"  srcset="https://img.shields.io/badge/0%25-a80319"><source media="(prefers-color-scheme: light)" alt="0%"  srcset="https://img.shields.io/badge/0%25-db3047"><img alt="0%" src="https://img.shields.io/badge/0%25-db3047"></picture>&nbsp; **p42–43：2**
 - [x] <picture><source media="(prefers-color-scheme: dark)" alt="100%"  srcset="https://img.shields.io/badge/100%25-1f9b03"><source media="(prefers-color-scheme: light)" alt="100%"  srcset="https://img.shields.io/badge/100%25-46c12a"><img alt="100%" src="https://img.shields.io/badge/100%25-46c12a"></picture>&nbsp; **p42–43：3**
 - [ ] <picture><source media="(prefers-color-scheme: dark)" alt="0%"  srcset="https://img.shields.io/badge/0%25-a80319"><source media="(prefers-color-scheme: light)" alt="0%"  srcset="https://img.shields.io/badge/0%25-db3047"><img alt="0%" src="https://img.shields.io/badge/0%25-db3047"></picture>&nbsp; **p42–43：4**
